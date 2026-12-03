@@ -11,14 +11,14 @@ This folder holds the test cases and results for the lab. Ranging from tests aga
 <br>
 <div align="center">
 
-# Files
+# Types of test
 
 </div>
  
-| File | Covers |
+| Types | Covers |
 |---|---|
-| [build-tests.md](build-tests.md) | Host, services, and tooling: BT01, BT05 to BT09, BT11, BT12 |
-| [network-tests.md](network-tests.md) | Segmentation and connectivity: BT02, BT03, BT04, BT10 |
+| [Build Tests](build-tests.md) | Host, service, and tooling checks: reboot persistence, Wazuh port exposure, SSH (Secure Shell) key login, capture tooling, time sync, Tailscale access, packet capture export, and rollback |
+| [Network Tests](network-tests.md) | Segmentation and connectivity checks: attacker and target isolation, IPv6 (Internet Protocol version 6) policy, Wazuh agent reporting, and the host-to-guest connectivity ladder |
  
 <br>
 <div align="center">

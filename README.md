@@ -17,7 +17,7 @@ A personal home lab project to simulates the Security Operation Center (SOC) usi
 
 </div>
 
-- **Problem statement:** Learning Cybersecurity as a beginner can be challenging with applying the fundamentals into practical applications. Especially with Blue Team when you have to understand the tech stacks, different tools' applications, and their behaviors across the vast network traffics before you can secure and protect the systems you are working with. Hence, this SOC home lab project serves a purpose for beginners like me to learn through applying fundamentals into realistic practical labs.
+- **Problem statement:** Learning Cybersecurity as a beginner can be challenging with applying the fundamentals into real world applications. Especially with Blue Team when you have to understand the tech stacks, different tools' applications, and their behaviors across the vast network traffics before you can secure and protect the systems you are working with. Hence, this SOC home lab project serves a purpose for beginners like me to learn through realistic practical labs.
 - **Goal:** To first understand my system through setting up an isolated lab environment using the limited resources. Then, perform tests against the setup to apply approppriate mitigations and perform different kinds of labs from basic to advance attack scenarios.
 - **What it demonstrates:**
   - SIEM (Security Information and Event Management) deployment and agent management with Wazuh
