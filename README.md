@@ -29,6 +29,25 @@ A personal home lab project to simulates the Security Operation Center (SOC) usi
 <br>
 <div align="center">
 
+# Table of Content
+
+</div>
+
+<div align="center">
+
+| ID | Title             |
+|------|------------------------|
+| 1    | [Lab Network](network/README.md)     |
+| 2    | [Build and Network tests](tests/README.md)    |
+| 3   | [Lab Mitigations](mitigations/README.md)  |
+| 4 | [Extra Documentation](docs/README.md) |
+| 5    | [SIEM Tool's configurations](siem-configurations/README.md) |
+
+</div>
+
+<br>
+<div align="center">
+
 # Status
 
 </div>
@@ -46,6 +65,8 @@ Status labels: **Planned** (designed, not built), **Configured, untested** (buil
 | Lab firewall rules between networks | Planned | - |
 | Rollback script | Planned | - |
 
+
+
 <br>
 <div align="center">
 
@@ -56,14 +77,14 @@ Status labels: **Planned** (designed, not built), **Configured, untested** (buil
 - **Topology diagrams (as built and planned):** [network/topology.md](network/topology.md)
 - **Addressing plan:** [network/addressing-plan.md](network/addressing-plan.md)
 
-### Hardware
+### 1. Hardware
 
 | Role | Device | CPU / RAM / Storage | OS |
 |---|---|---|---|
 | Lab host | HP Pavilion | <FILL> / 20 GB / 512 GB | Ubuntu 24.04 LTS |
 | Main device | Gigabyte G6 KF | <FILL> / 16 GB / 1 TB | Windows 11 |
 
-### Virtual Machines
+### 2. Virtual Machines
 
 | VM | OS | RAM | Role | Networks |
 |---|---|---|---|---|
@@ -71,7 +92,7 @@ Status labels: **Planned** (designed, not built), **Configured, untested** (buil
 | Ubuntu target | Ubuntu 24.04 | 4 GB | Target | <FILL> |
 | Windows target | Windows 11 | 4 GB | Target | <FILL> |
 
-## Tool Stack
+### 3. Tool Stack
 
 | Layer | Tool | Version | Purpose |
 |---|---|---|---|
