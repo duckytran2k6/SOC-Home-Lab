@@ -50,22 +50,20 @@ A personal home lab project to simulates the Security Operation Center (SOC) usi
 
 # Status
 
-</div>
-
 Status labels: **Planned** (designed, not built), **Configured, untested** (built, quick-checked), **Verified** (the matching build test passed).
 
 | Component | Status | Evidence |
 |---|---|---|
 | Host firewall (iptables, ip6tables) | Configured, untested | [docs/host-hardening.md](docs/host-hardening.md) |
 | Wazuh SIEM (3 containers) | Configured, untested | [siem/wazuh/](siem/wazuh/) |
-| Kali attacker VM | Configured, untested | - |
-| Remote access (Tailscale) | Configured, untested | - |
+| Kali attacker VM | Configured, tested | - |
+| Remote access (Tailscale) | Configured, tested | - |
 | Offline VM backups | Configured, untested | - |
 | Attacker and target networks | Planned | [network/topology.md](network/topology.md) |
 | Lab firewall rules between networks | Planned | - |
 | Rollback script | Planned | - |
 
-
+</div>
 
 <br>
 <div align="center">
