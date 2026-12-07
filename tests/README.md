@@ -35,14 +35,14 @@ This folder holds the test cases and results for the lab. Ranging from tests aga
 
 | ID | Title             |
 |------|------------------------|
-| [BT-01](tests/BT01.md)    | Reboot persistence     |
-| [BT-02](tests/BT02.md)    | Wazuh exposure    |
-| [BT-03](tests/BT03.md)    | SSH |
-| [BT-04](tests/BT04.md) | Capture tooling |
-| [BT-05](tests/BT05.md)    | Time sync |
-| [BT-06](tests/BT06.md) | Tailscale |
-| [BT-07](tests/BT07.md)    | Pcap export |
-| [BT-08](tests/BT08.md)    | Rollback |
+| [BT-01](../tests/BT01.md)    | Reboot persistence     |
+| [BT-02](../tests/BT02.md)    | Wazuh exposure    |
+| [BT-03](../tests/BT03.md)    | SSH |
+| [BT-04](../tests/BT04.md) | Capture tooling |
+| [BT-05](../tests/BT05.md)    | Time sync |
+| [BT-06](../tests/BT06.md) | Tailscale |
+| [BT-07](../tests/BT07.md)    | Pcap export |
+| [BT-08](../tests/BT08.md)    | Rollback |
 
 </div>
 
@@ -54,10 +54,10 @@ This folder holds the test cases and results for the lab. Ranging from tests aga
 
 | ID | Title             |
 |------|------------------------|
-| [NT-01](tests/NT01.md)    | Isolation     |
-| [NT-02](tests/NT02.md)    | IPv6    |
-| [NT-03](tests/NT03.md)    | Agents |
-| [NT-04](tests/NT04.md) | Connectivity ladder |
+| [NT-01](../tests/NT01.md)    | Isolation     |
+| [NT-02](../tests/NT02.md)    | IPv6    |
+| [NT-03](../tests/NT03.md)    | Agents |
+| [NT-04](../tests/NT04.md) | Connectivity ladder |
 
 </div>
 
