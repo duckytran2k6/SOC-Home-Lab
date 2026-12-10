@@ -2,7 +2,7 @@
 
 # Network Topology
 
-**Last updated:** 2026-12-02
+**Last updated:** 2026-12-07
 
 Below are the two diagrams with the first shows what is built today and the second shows the planned design for the attacker and target networks. Both use placeholders and lab ranges only.
 
@@ -13,7 +13,7 @@ Below are the two diagrams with the first shows what is built today and the seco
 
 ## D1. As Built
 
-**Status:** Configured, untested.
+**Status:** Configured, tested.
 
 All three VMs share the libvirt `default` network. The host firewall protects the host and the Wazuh ports, and it cannot filter traffic between VMs on the same virtual switch.
 
